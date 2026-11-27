@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <style>
+        .color-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: purple;
+            margin: 20px auto;
+            display: block;
+            border: 5px solid white;
+            box-shadow: 0 8px 20px rgba(40, 30, 60, 0.15);
+        }
+            
+            .color-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: white;
+            padding: 15px;
+            border-radius: 18px;
+
+
+         
+            }
+         .hex-code {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #51465f;
+    font-size: 14px;
+
+        }
+        #palette-container {
+            display: grid;
+               grid-template-columns: repeat(3, 1fr);
+               justify-content: center;
+               max-width: 600px;
+               margin: 40px auto;
+               gap: 30px;
+            }
+body {
+    background-color: #F0ECF8;
+}
+
+            
+        
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Lab Trendy Palette Colors</title>
+</head>
+
+<body>
+    <h1> Discover Trendy Palette Colors in just one click</h1>
+    <p>Your creativity starts with the perfect palette.</p>
+    <p> This tool is mainly used by designers, marketers, and creative professionals.</p>
+    <section>
+    <h2> Choose your desired size</h2>
+
+    <button class="palette-option"data-size="6">6 colors</button>
+    <button class="palette-option"data-size="8">8 colors</button>
+    <button class="palette-option"data-size="9">9 colors</button>
+
+    <button id="generate-button">Generate palette</button>
+
+</section> 
+<div id="palette-container">
+    <div class="color-item">
+        <div class="color-circle"></div>
+        <p class="hex-code">#800080</p>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
